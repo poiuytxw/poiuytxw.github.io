@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2247 1877" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="glass_night" transform="matrix(1,0,0,1,-259,-543)">
+        <path d="M1378,1000C1378,1000 1281.36,1011.05 1281,1103C1280.64,1194.95 1379,1208 1379,1208C1379,1208 1477.498,1211.444 1474,1105C1470.55,1000.023 1378,1000 1378,1000Z" style="fill:white;stroke:black;stroke-width:18.75px;"/>
+        <g transform="matrix(0.915493,0,0,0.846652,124.56338,168.369907)">
+            <path d="M1545,1111C1545,1111 1521.783,1086.197 1474,1105" style="fill:none;stroke:black;stroke-width:21.26px;"/>
+        </g>
+        <path d="M1624,1017C1624,1017 1535.454,1018.533 1539,1115C1542.546,1211.467 1631,1205 1631,1205C1631,1205 1699.348,1207.109 1701,1120C1702.849,1022.511 1624,1017 1624,1017Z" style="fill:white;stroke:black;stroke-width:18.75px;"/>
+    </g>
+</svg>

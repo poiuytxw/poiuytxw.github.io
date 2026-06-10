@@ -23,13 +23,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-cv",
-          title: "cv",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
           title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
@@ -82,44 +75,54 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-metaverse-classroom",
           title: 'Metaverse Classroom',
-          description: "Enabling cross-campus synchronous course through a VR classroom.",
+          description: "A cross-campus synchronous learning environment that uses VR classrooms to support shared presence, remote collaboration, and immersive course delivery.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy%202/";
-            },},{id: "projects-gamification-in-metaverse-education",
-          title: 'Gamification in Metaverse Education',
-          description: "Enhancing students&#39; motivation and learning outcomes using a gamified student responsive system",
+            },},{id: "projects-reconfigurable-modular-prototype-toolkit",
+          title: 'Reconfigurable Modular Prototype Toolkit',
+          description: "A reconfigurable modular prototyping toolkit for rapidly composing physical interfaces while maintaining continuity between tangible configurations and semantic software representations.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy%203/";
-            },},{id: "projects-talk-to-everything",
-          title: 'Talk to Everything',
-          description: "Enabling the intuitive audio interaction with everyday objects.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project%20copy%204/";
             },},{id: "projects-metaverse-design-thinking",
           title: 'Metaverse Design Thinking',
-          description: "Teaching assistant for HKUST EMIA 6500(Spring 2023)",
+          description: "Teaching assistant for HKUST EMIA 6500, supporting studio-based metaverse design, critique sessions, and project development in Spring 2023.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy%205/";
             },},{id: "projects-design-thinking",
           title: 'Design Thinking',
-          description: "Teaching assistant for HKUST EMIA 2020(Fall 2022)",
+          description: "Teaching assistant for HKUST EMIA 2020, supporting design research, ideation, prototyping, and student project feedback in Fall 2022.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy%206/";
-            },},{id: "projects-weak-robots",
-          title: 'Weak Robots',
-          description: "Using [weakness](https://www.icd.cs.tut.ac.jp/) as strength!",
+            },},{id: "projects-gamification-in-metaverse-education",
+          title: 'Gamification in Metaverse Education',
+          description: "Enhancing students&#39; motivation and learning outcomes using a gamified student responsive system",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy%207/";
             },},{id: "projects-3d-authoring-in-metaverse",
           title: '3D Authoring in Metaverse',
-          description: "To create a interactable world from scratch in VR.",
+          description: "A VR authoring workflow for constructing interactive 3D worlds from scratch, where generated objects carry interactive properties that support rapid scene generation, spatial editing, and embodied interaction design.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project%20copy/";
-            },},{id: "projects-human-ai-intimacy",
-          title: 'Human AI Intimacy',
-          description: "Is this a love eternal, or one fated to fail?",
+            },},{id: "projects-mmsys-2026-student-volunteer",
+          title: 'MMSys 2026 Student Volunteer',
+          description: "Student volunteer for ACM Multimedia Systems Conference 2026, supporting conference organization, attendee coordination, and on-site program operations.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
+              window.location.href = "/projects/service_mmsys26_sv/";
+            },},{id: "projects-academic-reviewing",
+          title: 'Academic Reviewing',
+          description: "Reviewer for human-computer interaction, ubiquitous computing, and extended reality research venues, contributing peer-review service to the broader research community.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/service_reviewing/";
+            },},{id: "projects-all-one-needs-to-know-about-social-media",
+          title: 'All One Needs to Know about Social Media',
+          description: "Guest speaker for HKUST EMIA 6500R, presenting a lecture on human-AI intimacy and discussing emerging interaction paradigms for emotionally meaningful human-AI relationships.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/teaching_hci/";
+            },},{id: "projects-choose-your-own-contact-microphone-workshop",
+          title: 'Choose Your Own Contact (Microphone) Workshop',
+          description: "Workshop support for Choose Your Own Contact (Microphone), contributing to the design of PCB boards for hands-on physical prototyping and interactive microphone-based experiences.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/teaching_physical_prototyping/";
             },},{
         id: 'social-custom_social',
         title: 'Custom_social',
