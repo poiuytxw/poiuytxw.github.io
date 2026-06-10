@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: me/photo/IMG_6049.JPG
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Room7028, Lee Shau Kee Business Building</p>
@@ -17,9 +17,14 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
+
+projects:
+  enabled: true
+  display_categories: [research, engineering, teaching]
+  horizontal: false
 
 latest_posts:
   enabled: false
@@ -28,8 +33,12 @@ latest_posts:
 ---
 Hi!
 
-I am a PhD student at the Hong Kong University of Science and Technology, under supervision from **Prof. Pan HUI** and **Prof. Tristan Braud**. I also acheived my bachelor degree of engineering majoring Electronic Engineering and minoring robotics in HKUST. My research interests include human computer interaction, ubiquitious computing, robotics and VR/AR.  I am deeply passionate about exploring novel ways to bridge the gap between humans and technology, with a particular emphasis on creating immersive experiences, enhancing user engagement, and driving innovation in next-generation computing systems.
+I am a PhD student at the Hong Kong University of Science and Technology, supervised by <a class="supervisor-link supervisor-link--first" href="https://panhui.people.ust.hk/index.html"><strong>Prof. Pan HUI</strong></a> and <a class="supervisor-link" href="https://braudt.people.ust.hk/"><strong>Prof. Tristan Braud</strong></a>. I received my bachelor's degree in Engineering from HKUST, majoring in Electronic Engineering and minoring in Robotics.
 
-I have published work in CSCW, UIST, and I am actively involved in collaborative research projects. My academic journey is driven by curiosity and a commitment to impactful scholarship.
+My research sits at the intersection of human-computer interaction, ubiquitous computing, robotics, and VR/AR. I design and study interactive systems that connect digital intelligence with everyday physical and social experiences, with a current focus on intelligent wearables, extended reality, and human-AI relationships.
 
-Feel free to reach out to me for collaboration or discussion.
+My work has appeared in venues including CSCW, UIST, and IEEE VR. I enjoy building research prototypes, running user-centered studies, and collaborating on systems that make emerging technologies more expressive, situated, and meaningful in daily life.
+
+Here is my <a class="cv-inline-link" href="/assets/pdf/cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>.
+
+Feel free to reach out for collaboration or discussion.

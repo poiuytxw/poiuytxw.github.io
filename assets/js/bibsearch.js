@@ -1,30 +1,26 @@
-import { highlightSearchTerm } from "./highlight-search-term.js";
-
 document.addEventListener("DOMContentLoaded", function () {
+  const input = document.getElementById("bibsearch");
+  const filterButtons = Array.from(document.querySelectorAll("[data-bibsearch-filter]"));
+  const publicationsSection = document.getElementById("publications");
+
+  if (!input || !publicationsSection) {
+    return;
+  }
+
   // actual bibsearch logic
   const filterItems = (searchTerm) => {
-    document.querySelectorAll(".bibliography, .unloaded").forEach((element) => element.classList.remove("unloaded"));
+    publicationsSection.querySelectorAll(".bibliography, .unloaded").forEach((element) => element.classList.remove("unloaded"));
+    const normalizedSearchTerm = searchTerm.trim().toLowerCase();
 
-    // highlight-search-term
-    if (CSS.highlights) {
-      const nonMatchingElements = highlightSearchTerm({ search: searchTerm, selector: ".bibliography > li" });
-      if (nonMatchingElements == null) {
-        return;
-      }
-      nonMatchingElements.forEach((element) => {
+    publicationsSection.querySelectorAll(".bibliography > li").forEach((element) => {
+      const topics = element.querySelector("[data-publication-topics]")?.dataset.publicationTopics || "";
+      const text = `${element.innerText} ${topics}`.toLowerCase();
+      if (normalizedSearchTerm && text.indexOf(normalizedSearchTerm) === -1) {
         element.classList.add("unloaded");
-      });
-    } else {
-      // Simply add unloaded class to all non-matching items if Browser does not support CSS highlights
-      document.querySelectorAll(".bibliography > li").forEach((element, index) => {
-        const text = element.innerText.toLowerCase();
-        if (text.indexOf(searchTerm) == -1) {
-          element.classList.add("unloaded");
-        }
-      });
-    }
+      }
+    });
 
-    document.querySelectorAll("h2.bibliography").forEach(function (element) {
+    publicationsSection.querySelectorAll("h2.bibliography").forEach(function (element) {
       let iterator = element.nextElementSibling; // get next sibling element after h2, which can be h3 or ol
       let hideFirstGroupingElement = true;
       // iterate until next group element (h2), which is already selected by the querySelectorAll(-).forEach(-)
@@ -50,21 +46,22 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   };
 
-  const updateInputField = () => {
-    const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
-    document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
+  const updateActiveButton = (searchTerm) => {
+    filterButtons.forEach((button) => {
+      button.classList.toggle("is-active", button.dataset.bibsearchQuery === searchTerm);
+    });
   };
 
-  // Sensitive search. Only start searching if there's been no input for 300 ms
-  let timeoutId;
-  document.getElementById("bibsearch").addEventListener("input", function () {
-    clearTimeout(timeoutId); // Clear the previous timeout
-    const searchTerm = this.value.toLowerCase();
-    timeoutId = setTimeout(filterItems(searchTerm), 300);
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const searchTerm = button.dataset.bibsearchQuery || "";
+      input.value = searchTerm;
+      filterItems(searchTerm);
+      updateActiveButton(searchTerm);
+    });
   });
 
-  window.addEventListener("hashchange", updateInputField); // Update the filter when the hash changes
-
-  updateInputField(); // Update filter when page loads
+  input.value = "";
+  filterItems("");
+  updateActiveButton("");
 });

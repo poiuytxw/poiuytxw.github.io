@@ -1,9 +1,9 @@
 ---
 layout: page
 title: 3D Authoring in Metaverse
-description: To create a interactable world from scratch in VR.
-img: assets/img/download.png
-importance: 1
+description: A VR authoring workflow for constructing interactive 3D worlds from scratch, where generated objects carry interactive properties that support rapid scene generation, spatial editing, and embodied interaction design.
+img: assets/img/project/generation.png
+importance: 2
 category: research
 related_publications: true
 ---

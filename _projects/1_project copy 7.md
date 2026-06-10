@@ -1,14 +1,11 @@
 ---
 layout: page
-title: Weak Robots
-description: Using [weakness](https://www.icd.cs.tut.ac.jp/) as strength!
-img: assets/img/953.jpg
-importance: 1
-category: research
-related_publications: true
+title: Gamification in Metaverse Education
+description: Enhancing students' motivation and learning outcomes using a gamified student responsive system
+img: assets/img/project/vrhoot.png
+importance: 4
+category: engineering
+related_publications: false
 ---
-https://www.icd.cs.tut.ac.jp/
 
-This is a ongoing project
-Aiming for IMWUT
 ---

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2247 1877" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(0.919043,0.000767,0.000767,0.999993,-38.691876,-546.84099)">
+        <g id="table">
+            <path d="M99,2225L2421,2203" style="fill:none;stroke:black;stroke-width:52.02px;"/>
+        </g>
+    </g>
+    <g id="computer" transform="matrix(1.105132,0,0,1.105132,-471.717715,-793.027318)">
+        <path d="M1821,1027L1757,1911L1812,1952L1873,1057L1821,1027Z" style="fill:rgb(25,43,64);stroke:black;stroke-width:16.97px;"/>
+        <path d="M2361,1029L1873,1057L1824,1024L2303,999L2361,1029Z" style="fill:rgb(25,43,64);stroke:black;stroke-width:16.97px;"/>
+        <path d="M1819,1949L2297,1812L2360,1030L1878,1061" style="fill:rgb(25,43,64);stroke:black;stroke-width:16.97px;"/>
+        <path d="M2180.663,1852.535L2143,2115L2032,2122L2016,1896" style="fill:rgb(25,43,64);stroke:black;stroke-width:16.97px;"/>
+        <path d="M1788,2129L2379,2121L2378,2198L1775,2207L1788,2129Z" style="fill:rgb(25,43,64);stroke:black;stroke-width:16.97px;"/>
+    </g>
+</svg>

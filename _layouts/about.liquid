@@ -1,80 +1,277 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
-    {% endif %}
-
-    <div class="clearfix">{{ content }}</div>
-
-    <!-- News -->
+<div class="post about-one-page">
+  <nav class="about-tracking" aria-label="Page sections">
+    <a class="about-tracking__link" href="#about" data-about-track-link>about</a>
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
+      <a class="about-tracking__link" href="#news" data-about-track-link>news</a>
     {% endif %}
-
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
-
-    <!-- Selected papers -->
+    <a class="about-tracking__link" href="#ongoing-research" data-about-track-link>ongoing research</a>
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
+      <a class="about-tracking__link" href="#selected-publications" data-about-track-link>selected publications</a>
     {% endif %}
-
-    <!-- Social -->
+    <a class="about-tracking__link" href="#publications" data-about-track-link>publications</a>
+    {% if page.projects and page.projects.enabled %}
+      <a class="about-tracking__link" href="#projects" data-about-track-link>projects</a>
+      {% assign teaching_projects = site.projects | where: "category", "teaching" %}
+      {% assign service_projects = site.projects | where: "category", "service" %}
+      {% if teaching_projects.size > 0 %}
+        <a class="about-tracking__link" href="#teaching" data-about-track-link>teaching</a>
+      {% endif %}
+      {% if service_projects.size > 0 %}
+        <a class="about-tracking__link" href="#service" data-about-track-link>service</a>
+      {% endif %}
+    {% endif %}
     {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
+      <a class="about-tracking__link" href="#contact" data-about-track-link>contact</a>
+    {% endif %}
+  </nav>
 
-        <div class="contact-note">{{ site.contact_note }}</div>
+  <div class="about-one-page__content">
+    <header class="post-header about-section" id="about" data-about-track-section>
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold about-name-highlight">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+    </header>
+
+    <article>
+      <section class="about-section">
+        {% if page.profile %}
+          <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+            {% if page.profile.images %}
+              {% assign profile_images = page.profile.images %}
+              {% if page.profile.image_circular %}
+                {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+              {% else %}
+                {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
+              {% endif %}
+              <div id="profile-photo-carousel" class="profile-carousel carousel slide carousel-fade {{ profile_image_class }}" data-ride="carousel" data-interval="3200" data-pause="false">
+                <div class="carousel-inner">
+                  {% for image in profile_images %}
+                    <div class="carousel-item{% if forloop.first %} active{% endif %}">
+                      <img
+                        class="profile-carousel__image d-block w-100"
+                        src="{{ image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+                        alt="{{ page.profile.image }}"
+                        loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+                      >
+                    </div>
+                  {% endfor %}
+                </div>
+              </div>
+            {% elsif page.profile.image %}
+              {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+              {% if page.profile.image_circular %}
+                {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+              {% else %}
+                {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
+              {% endif %}
+              {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
+              {%
+                include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+                cache_bust=true
+              %}
+            {% endif %}
+            {% if page.profile.more_info %}
+              <div class="more-info">{{ page.profile.more_info }}</div>
+            {% endif %}
+          </div>
+        {% endif %}
+
+        <div class="clearfix about-intro">
+          <div class="about-intro-copy" data-about-scramble>{{ content }}</div>
+        </div>
+      </section>
+
+      <figure class="about-task-illustration" data-about-illustration aria-label="Movable personal assistant" role="button" tabindex="0" aria-expanded="false">
+        <button class="about-task-illustration__tool-button about-task-illustration__tool-button--theme" type="button" data-about-theme-toggle aria-label="Change theme" title="Change theme">
+          <i class="ti ti-moon-filled about-task-illustration__theme-icon about-task-illustration__theme-icon--dark" aria-hidden="true"></i>
+          <i class="ti ti-sun-filled about-task-illustration__theme-icon about-task-illustration__theme-icon--light" aria-hidden="true"></i>
+        </button>
+        <button class="about-task-illustration__tool-button about-task-illustration__tool-button--cv" type="button" data-about-cv-toggle aria-label="Preview CV" title="Preview CV">
+          <i class="ti ti-file-text" aria-hidden="true"></i>
+        </button>
+        <div class="about-task-illustration__stage">
+          <img class="about-task-illustration__layer about-task-illustration__body" src="{{ '/assets/img/figures/body.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__head" src="{{ '/assets/img/figures/head.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__eyes" src="{{ '/assets/img/figures/eyes.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__glass" src="{{ '/assets/img/figures/glass.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__glass-night" src="{{ '/assets/img/figures/glass_night.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__arm" src="{{ '/assets/img/figures/arm.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__light" src="{{ '/assets/img/figures/light.svg' | relative_url }}" alt="" aria-hidden="true">
+          <img class="about-task-illustration__layer about-task-illustration__computer" src="{{ '/assets/img/figures/computer.svg' | relative_url }}" alt="" aria-hidden="true">
+          <span class="about-task-illustration__swipe" aria-hidden="true"></span>
+        </div>
+      </figure>
+
+      <div class="about-cv-popup" data-about-cv-popup aria-hidden="true">
+        <div class="about-cv-popup__backdrop" data-about-cv-close></div>
+        <section class="about-cv-popup__panel" role="dialog" aria-modal="true" aria-label="CV preview">
+          <header class="about-cv-popup__header">
+            <h2>CV Preview</h2>
+            <button class="about-cv-popup__close" type="button" data-about-cv-close aria-label="Close CV preview">
+              <i class="ti ti-x" aria-hidden="true"></i>
+            </button>
+          </header>
+          <iframe class="about-cv-popup__frame" src="{{ '/assets/pdf/cv.pdf' | relative_url }}" title="CV preview"></iframe>
+        </section>
       </div>
-    {% endif %}
 
-    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% include newsletter.liquid center=true %}
-    {% endif %}
-  </article>
+      {% if page.announcements and page.announcements.enabled %}
+        <section class="about-section" id="news" data-about-track-section>
+          <h2>news</h2>
+          {% include news.liquid limit=true %}
+        </section>
+      {% endif %}
+
+      <section class="about-section" id="ongoing-research" data-about-track-section>
+        <h2>Ongoing Research</h2>
+        <div class="ongoing-research-layout">
+          <div class="ongoing-research-figure hexblocks-ongoing" aria-label="HexBlocks ambient research scene">
+            <div class="hexblocks-scene-stage" data-hexblocks-ambient-scene></div>
+          </div>
+          <div class="ongoing-research-copy">
+            <h3>HexBlocks: Reconfigurable Physical Prototyping Toolkit with Semantic Continuity</h3>
+            <p>
+              HexBlocks is an open-source, full-stack prototyping toolkit for rapidly constructing reconfigurable physical interfaces while preserving semantic continuity across hardware configurations and software representations.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {% if page.selected_papers %}
+        <section class="about-section" id="selected-publications" data-about-track-section>
+          <h2>selected publications</h2>
+          {% include selected_papers.liquid %}
+        </section>
+      {% endif %}
+
+      <section class="about-section" id="publications" data-about-track-section>
+        <h2>publications</h2>
+        <p class="post-description">publications by categories in reversed chronological order. generated by jekyll-scholar.</p>
+        {% include bib_search.liquid %}
+        <div class="publications">
+          {% bibliography %}
+        </div>
+      </section>
+
+      {% if page.projects and page.projects.enabled %}
+        <section class="about-section" id="projects" data-about-track-section>
+          <h2>projects</h2>
+          <div class="projects">
+            {% assign sorted_projects = site.projects | sort: "importance" %}
+            <div class="publications project-publications">
+              <ol class="bibliography">
+                {% for project in sorted_projects %}
+                  {% unless project.category == "teaching" or project.category == "service" %}
+                    <li class="project-publication-item">
+                      <div class="row align-items-center">
+                        <div class="{% if project.img %}col-sm-8{% else %}col-sm-12{% endif %}">
+                          <div class="title">
+                            <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">{{ project.title }}</a>
+                          </div>
+                          <div class="periodical">
+                            <em>{{ project.description }}</em>
+                          </div>
+                        </div>
+                        {% if project.img %}
+                          <div class="col-sm-4 project-publication-preview">
+                            <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}" aria-label="{{ project.title }}">
+                              {% include figure.liquid loading="lazy" path=project.img sizes="(min-width: 768px) 220px, 95vw" alt="project thumbnail" class="project-publication-image" %}
+                            </a>
+                          </div>
+                        {% endif %}
+                      </div>
+                    </li>
+                  {% endunless %}
+                {% endfor %}
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        {% assign teaching_projects = site.projects | where: "category", "teaching" %}
+        {% if teaching_projects.size > 0 %}
+          <section class="about-section" id="teaching" data-about-track-section>
+            <h2>teaching</h2>
+            <div class="publications teaching-publications">
+              <ol class="bibliography">
+                {% assign sorted_teaching_projects = teaching_projects | sort: "importance" %}
+                {% for project in sorted_teaching_projects %}
+                  <li>
+                    <div class="row">
+                      <div class="col-sm-12">
+                        <div class="title">{{ project.title }}</div>
+                        <div class="periodical">
+                          {% if project.year %}
+                            {{ project.year }}.
+                          {% endif %}
+                          <em>{{ project.description }}</em>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                {% endfor %}
+              </ol>
+            </div>
+          </section>
+        {% endif %}
+
+        {% assign service_projects = site.projects | where: "category", "service" %}
+        {% if service_projects.size > 0 %}
+          <section class="about-section" id="service" data-about-track-section>
+            <h2>service</h2>
+            <div class="publications service-publications">
+              <ol class="bibliography">
+                {% assign sorted_service_projects = service_projects | sort: "importance" %}
+                {% for project in sorted_service_projects %}
+                  <li>
+                    <div class="row">
+                      <div class="col-sm-12">
+                        <div class="title">{{ project.title }}</div>
+                        <div class="periodical">
+                          {% if project.year %}
+                            {{ project.year }}.
+                          {% endif %}
+                          <em>{{ project.description }}</em>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                {% endfor %}
+              </ol>
+            </div>
+          </section>
+        {% endif %}
+      {% endif %}
+
+      {% if page.latest_posts and page.latest_posts.enabled %}
+        <section class="about-section" id="latest-posts" data-about-track-section>
+          <h2>latest posts</h2>
+          {% include latest_posts.liquid %}
+        </section>
+      {% endif %}
+
+      {% if page.social %}
+        <section class="about-section" id="contact" data-about-track-section>
+          <h2>contact</h2>
+          <div class="social">
+            <div class="contact-icons">{% include social.liquid %}</div>
+            <div class="contact-note">{{ site.contact_note }}</div>
+          </div>
+        </section>
+      {% endif %}
+
+      {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
+        {% include newsletter.liquid center=true %}
+      {% endif %}
+    </article>
+  </div>
 </div>

@@ -2,96 +2,147 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+      value: Xuetong Wang
+    - name: Email
+      value: <a href="mailto:xwangdd@connect.ust.hk">xwangdd@connect.ust.hk</a>
+    - name: Website
+      value: <a href="https://poiuytxw.github.io">poiuytxw.github.io</a>
+    - name: ORCID
+      value: <a href="https://orcid.org/0000-0002-9625-2012">0000-0002-9625-2012</a>
+    - name: Google Scholar
+      value: <a href="https://scholar.google.com/citations?user=JhBMTEMAAAAJ">Scholar Profile</a>
+    - name: Address
+      value: Room 7028, Lee Shau Kee Business Building, The Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 2021
+    - title: Ph.D. Student
+      institution: The Hong Kong University of Science and Technology, Hong Kong
+      year: Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - Supervised by <a href="https://panhui.people.ust.hk/index.html">Prof. Pan HUI</a> and <a href="https://braudt.people.ust.hk/">Prof. Tristan Braud</a>.
+        - Research areas include human-computer interaction, ubiquitous computing, robotics, VR/AR, intelligent wearables, and human-AI relationships.
+    - title: B.Eng. in Electronic Engineering
+      institution: The Hong Kong University of Science and Technology, Hong Kong
+      year:
       description:
-        - Description 1.
-        - Description 2.
+        - Minor in Robotics.
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Research Interests
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Human-Computer Interaction and Ubiquitous Computing
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Interactive systems that connect digital intelligence with everyday physical and social experiences.
+        - Intelligent wearables, on-body interfaces, and human-object interaction.
+    - title: Extended Reality and Social Computing
       items:
-        - Description 1.
-        - Description 2.
+        - VR/AR systems for creative work, metaverse authoring, education, and social interaction.
+        - User perception, safety, collaboration, and platform design in social virtual environments.
+    - title: Human-AI Relationships
+      items:
+        - Human-AI intimacy, AI companionship, anthropomorphic interaction, and emotionally meaningful AI-mediated experiences.
 
-- title: Other Interests
-  type: list
+- title: Publications
+  type: time_table
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - title: "Enhancing Creativity in Virtuality: How Annotations in Creative Support Tool Innovate Design Ideation in Virtual Reality"
+      year: 2026
+      description:
+        - <strong>Xuetong Wang</strong>, Ching Christie Pang, Zhen Wu, Ahmad Alhilal, Simin Yang, Tristan Braud, and Pan Hui.
+        - IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR 2026), pp. 574-584.
+        - <a href="https://doi.org/10.1109/VR67842.2026.00077">doi:10.1109/VR67842.2026.00077</a>
+    - title: "The AI Amplifier Effect: Defining Human-AI Intimacy and Romantic Relationships with Conversational AI"
+      year: 2026
+      description:
+        - Ching Christie Pang, Yi Gao, <strong>Xuetong Wang</strong>, and Pan Hui.
+        - arXiv preprint arXiv:2603.08084.
+        - <a href="https://arxiv.org/abs/2603.08084">arxiv.org/abs/2603.08084</a>
+    - title: "Talking Spell: A Wearable System Enabling Real-Time Anthropomorphic Voice Interaction with Everyday Objects"
+      year: 2025
+      description:
+        - <strong>Xuetong Wang</strong>, Ching Christie Pang, and Pan Hui.
+        - Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST 2025), Article 117, 17 pages.
+        - <a href="https://doi.org/10.1145/3746059.3747617">doi:10.1145/3746059.3747617</a>
+    - title: "Demonstrating Talking Spell: A Wearable System for Real-Time Anthropomorphic Interaction with Everyday Objects"
+      year: 2025
+      description:
+        - <strong>Xuetong Wang</strong>, Ching Christie Pang, and Pan Hui.
+        - Adjunct Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST Adjunct 2025), Article 54, 3 pages.
+        - <a href="https://doi.org/10.1145/3746058.3758985">doi:10.1145/3746058.3758985</a>
+    - title: "My Dataset of Love: A Preliminary Mixed-Method Exploration of Human-AI Romantic Relationships"
+      year: 2025
+      description:
+        - <strong>Xuetong Wang</strong>, Ching Christie Pang, and Pan Hui.
+        - Proceedings of the ACM on Human-Computer Interaction, 9(CSCW2), Article 351, 34 pages.
+        - <a href="https://doi.org/10.1145/3757532">doi:10.1145/3757532</a>
+    - title: "Avatar Appearance and Behavior of Potential Harassers Affect Users' Perceptions and Response Strategies in Social Virtual Reality (VR): A Mixed-Methods Study"
+      year: 2024
+      description:
+        - <strong>Xuetong Wang</strong>, Ziyan Wang, Mingmin Zhang, Kangyou Yu, Pan Hui, and Mingming Fan.
+        - Proceedings of the ACM on Human-Computer Interaction, 8(CSCW2), Article 395, 27 pages.
+        - <a href="https://doi.org/10.1145/3686934">doi:10.1145/3686934</a>
+    - title: "From Prompt to Metaverse: User Perceptions of Personalized Spaces Crafted by Generative AI"
+      year: 2024
+      description:
+        - Simin Yang, Yuk Hang Tsui, Xian Wang, Ahmad Alhilal, Reza Hadi Mogavi, <strong>Xuetong Wang</strong>, and Pan Hui.
+        - Companion Publication of the 2024 Conference on Computer-Supported Cooperative Work and Social Computing (CSCW Companion 2024), pp. 497-504.
+        - <a href="https://doi.org/10.1145/3678884.3681897">doi:10.1145/3678884.3681897</a>
+
+- title: Research Projects
+  type: time_table
+  contents:
+    - title: HexBlocks / Reconfigurable Modular Prototype Toolkit
+      year: Ongoing
+      description:
+        - Developing a reconfigurable modular prototyping toolkit for rapidly composing physical interfaces while maintaining continuity between tangible configurations and semantic software representations.
+        - The project explores open-source, full-stack workflows for reconfigurable physical interfaces with semantic continuity.
+    - title: 3D Authoring in Metaverse
+      year: Ongoing
+      description:
+        - Designing a VR authoring workflow for constructing interactive 3D worlds from scratch, where generated objects carry interactive properties that support rapid scene generation, spatial editing, and embodied interaction design.
+    - title: Metaverse Classroom
+      year:
+      description:
+        - Built a cross-campus synchronous learning environment that uses VR classrooms to support shared presence, remote collaboration, and immersive course delivery.
+    - title: Gamification in Metaverse Education
+      year:
+      description:
+        - Designed gamified student response experiences to enhance motivation and learning outcomes in metaverse education.
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: Guest Speaker, All One Needs to Know about Social Media
+      institution: HKUST EMIA 6500R
+      year: Spring 2026
+      description:
+        - Presented a guest lecture on human-AI intimacy and emerging interaction paradigms for emotionally meaningful human-AI relationships.
+    - title: Choose Your Own Contact (Microphone) Workshop
+      year:
+      description:
+        - Supported the workshop and contributed to PCB board design for hands-on physical prototyping and interactive microphone-based experiences.
+    - title: Teaching Assistant, Metaverse Design Thinking
+      institution: HKUST EMIA 6500
+      year: Spring 2023
+      description:
+        - Supported studio-based metaverse design, critique sessions, and project development.
+    - title: Teaching Assistant, Design Thinking
+      institution: HKUST EMIA 2020
+      year: Fall 2022
+      description:
+        - Supported design research, ideation, prototyping, and student project feedback.
+
+- title: Service
+  type: time_table
+  contents:
+    - title: Student Volunteer
+      institution: ACM Multimedia Systems Conference (MMSys 2026)
+      year: April 2026
+      description:
+        - Supported conference organization, attendee coordination, and on-site program operations.
+    - title: Academic Reviewing
+      year:
+      description:
+        - Reviewer for human-computer interaction, ubiquitous computing, and extended reality research venues.

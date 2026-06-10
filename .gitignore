@@ -10,4 +10,7 @@ Gemfile.lock
 assets/libs/
 node_modules/
 vendor
+.venv/
 .idea
+_config_local.yml
+_image_backups/

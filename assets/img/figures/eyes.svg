@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2247 1877" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="eyes" transform="matrix(1,0,0,1,-234,-516)">
+        <g transform="matrix(0.451923,0,0,0.289157,732.875,785.349398)">
+            <path d="M1339,1143.5L1391,1143.5L1443,1143.5C1443,1166.42 1419.719,1185 1391,1185C1362.281,1185 1339,1166.42 1339,1143.5Z" style="fill:rgb(56,91,129);stroke:rgb(85,49,113);stroke-width:49.42px;"/>
+        </g>
+        <g transform="matrix(0.451923,0,0,0.289157,1013.875,784.349398)">
+            <path d="M1339,1143.5L1391,1143.5L1443,1143.5C1443,1166.42 1419.719,1185 1391,1185C1362.281,1185 1339,1166.42 1339,1143.5Z" style="fill:rgb(56,91,129);stroke:rgb(85,49,113);stroke-width:49.42px;"/>
+        </g>
+        <g transform="matrix(1,0,0,1.02381,-5,-46.690476)">
+            <ellipse cx="1386.5" cy="1100" rx="15.5" ry="21" style="stroke:black;stroke-width:18.53px;"/>
+        </g>
+        <g transform="matrix(0.903226,0,0,0.952381,362.677419,38.380952)">
+            <ellipse cx="1386.5" cy="1100" rx="15.5" ry="21" style="stroke:black;stroke-width:20.2px;"/>
+        </g>
+    </g>
+</svg>

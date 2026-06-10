@@ -1,11 +1,14 @@
 ---
 layout: page
-title: Gamification in Metaverse Education
-description: Enhancing students' motivation and learning outcomes using a gamified student responsive system
-img: assets/img/VRHoot.jpg
+title: Reconfigurable Modular Prototype Toolkit
+description: A reconfigurable modular prototyping toolkit for rapidly composing physical interfaces while maintaining continuity between tangible configurations and semantic software representations.
+img: assets/img/project/hexblock.png
 importance: 1
-category: engineering
-related_publications: false
+category: research
+related_publications: true
 ---
+https://www.icd.cs.tut.ac.jp/
 
+This is a ongoing project
+Aiming for IMWUT
 ---
